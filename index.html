@@ -1,0 +1,356 @@
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💔 10 Mga Reaksiyong Kimikal ng Pagkawala ng Pag-ibig</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            text-align: center;
+            padding: 40px 0;
+            animation: fadeInDown 1s ease-out;
+        }
+        h1 {
+            font-size: 2.5rem;
+            color: #d63031;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            color: #e17055;
+            margin-bottom: 30px;
+        }
+        .reactions-grid {
+            display: grid;
+            gap: 20px;
+            margin-bottom: 40px;
+        }
+        .reaction-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        .reaction-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+        .reaction-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #0984e3;
+            margin-bottom: 10px;
+        }
+        .reaction-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #2d3436;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .reaction-description {
+            line-height: 1.6;
+            color: #636e72;
+        }
+        .speaking-indicator {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #00b894;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+        .speaking-indicator.active {
+            opacity: 1;
+            animation: pulse 1s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+        .summary-section {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+            text-align: center;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+        .summary-section:hover {
+            transform: translateY(-3px);
+        }
+        .summary-title {
+            font-size: 1.5rem;
+            color: #d63031;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #636e72;
+            font-size: 0.9rem;
+        }
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .reaction-card {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>💔 10 Mga Reaksiyong Kimikal ng Pagkawala ng Pag-ibig</h1>
+            <p class="subtitle">I-click ang anumang reaksiyon para marinig ang boses na AI na ipaliwanag kung paano magaling na gumaling!</p>
+        </header>
+        <main class="reactions-grid">
+            <!-- Reaksiyon 1 -->
+            <div class="reaction-card" data-reaction="1">
+                <div class="reaction-number">1️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-flask"></i>
+                    Pagtanggi sa Pagbagsak
+                </div>
+                <div class="reaction-description">
+                    Kapag tumatanggi ka na tanggapin ang katotohanan, ang iyong utak ay sumasailalim sa kimikal na pagbagsak. Tanggapin ang katotohanan upang mapanatili ang antas ng serotonina.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+            <!-- Reaksiyon 2 -->
+            <div class="reaction-card" data-reaction="2">
+                <div class="reaction-number">2️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-fire"></i>
+                    Poot na Kombusyon
+                </div>
+                <div class="reaction-description">
+                    Ang iyong kortisol ay tumaas sa panahon ng mga episode ng poot. Ilipat ang enerhiyang ito sa pisikal na aktibidad imbes na maging mapangwasak.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+            <!-- Reaksiyon 3 -->
+            <div class="reaction-card" data-reaction="3">
+                <div class="reaction-number">3️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-tint"></i>
+                    Pagtutol na Kondensasyon
+                </div>
+                <div class="reaction-description">
+                    Nagbibigay-daan ang bahaging ito sa mental na alabok habang bumababa ang dopamina. Gumawa ng konkretong plano imbes na hipotetikal na sitwasyon.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+            <!-- Reaksiyon 4 -->
+            <div class="reaction-card" data-reaction="4">
+                <div class="reaction-number">4️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-moon"></i>
+                    Depresyon na Kristalisasyon
+                </div>
+                <div class="reaction-description">
+                    Ang serotonina ay nagiging kristal na kalungkutan. Buksan ang siklo sa pamamagitan ng pag-expose sa sikat ng araw at mga gawain na nakaka-endorphin.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+            <!-- Reaksiyon 5 -->
+            <div class="reaction-card" data-reaction="5">
+                <div class="reaction-number">5️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-sun"></i>
+                    Pagtanggap na Oksidasyon
+                </div>
+                <div class="reaction-description">
+                    Habang ibinibigay mo ang loob, ang neural na daanan ay nagsusulit at nagrereorganisa. Naglalagay ito ng espasyo para sa bagong koneksyon at oportunidad sa paglago.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+            <!-- Reaksiyon 6 -->
+            <div class="reaction-card" data-reaction="6">
+                <div class="reaction-number">6️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-seedling"></i>
+                    Sariling Pagmamahal na Sintesis
+                </div>
+                <div class="reaction-description">
+                    Ang produksyon ng oksitosina ay tumaas habang nililinang mo ang iyong sarili. Nagbibigay ito ng feedback loop ng positibong pagpaparami.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+            <!-- Reaksiyon 7 -->
+            <div class="reaction-card" data-reaction="7">
+                <div class="reaction-number">7️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-brain"></i>
+                    Rewiring ng Neural na Daanan
+                </div>
+                <div class="reaction-description">
+                    Ang mga reseptor ng dopamina ay muling nag-aayos sa paglipas ng panahon. Palitan ang negatibong pattern ng pag-iisip gamit ang mga kapangyarihang mantra.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+            <!-- Reaksiyon 8 -->
+            <div class="reaction-card" data-reaction="8">
+                <div class="reaction-number">8️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-heartbeat"></i>
+                    Pagbabalik ng Emosyonal na Balansya
+                </div>
+                <div class="reaction-description">
+                    Ang kortisol at adrenalin ay natural na nagbabalanse. Praktisin ang pagmamasid upang ma-accelerate ang proseso ng homeostasis.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+            <!-- Reaksiyon 9 -->
+            <div class="reaction-card" data-reaction="9">
+                <div class="reaction-number">9️⃣</div>
+                <div class="reaction-title">
+                    <i class="fas fa-puzzle-piece"></i>
+                    Rekonstruksyon ng Identidad
+                </div>
+                <div class="reaction-description">
+                    Habang inaalala mo ang iyong sarili matapos ang pagkawala ng pag-ibig, ang mga neurotransmitter ay umaangkop. Tinanggap ang transformasyon bilang alkemiya para sa personal na paglago.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+            <!-- Reaksiyon 10 -->
+            <div class="reaction-card" data-reaction="10">
+                <div class="reaction-number">🔟</div>
+                <div class="reaction-title">
+                    <i class="fas fa-star"></i>
+                    Pag-aktibasyon ng Potensyal na Hinaharap
+                </div>
+                <div class="reaction-description">
+                    Ang endorphins ay umuusbong kapag nakafocus ka sa mga posibilidad. Ito nagpapabilis sa pagbuo ng bagong romantikong at platonicong koneksyon.
+                </div>
+                <div class="speaking-indicator"></div>
+            </div>
+        </main>
+        <section class="summary-section" id="summary">
+            <div class="summary-title">
+                <i class="fas fa-scroll"></i>
+                💡 Talumpati sa Paggaling: Ang Agham ng Pag-alis
+            </div>
+            <div class="reaction-description">
+                Ang pagkawala ng pag-ibig ay nagtrigger ng komplikadong neurokimikal na proseso na kahalintulad ng sintomas ng pag-withdrawal. Sa pamamagitan ng pag-unawa sa mga reaksiyong ito, maaari kang aktibong makilahok sa iyong pagbawi. Tandaan: may layunin ang bawat emosyon, at ang paggaling ay sumusunod sa mga natural na batas ng kimika at biyolohiya. Maghintay ka sa iyong sarili habang nababalikan ng iyong panloob na ekosistema!
+            </div>
+        </section>
+        <footer>
+            <p>Ginawa sa ❤️ | I-click ang anumang kard upang marinig ang paliwanag</p>
+        </footer>
+    </div>
+    <script>
+        // Speech synthesis setup
+        const synth = window.speechSynthesis;
+        
+        // Reaksiyon na teksto na may boses na AI
+        const reactionTexts = {
+            1: "Pagtanggi sa Pagbagsak: Kapag tumatanggi ka na tanggapin ang katotohanan, ang iyong utak ay sumasailalim sa kimikal na pagbagsak. Tanggapin ang katotohanan upang mapanatili ang antas ng serotonina.",
+            2: "Poot na Kombusyon: Ang iyong kortisol ay tumaas sa panahon ng mga episode ng poot. Ilipat ang enerhiyang ito sa pisikal na aktibidad imbes na maging mapangwasak.",
+            3: "Pagtutol na Kondensasyon: Nagbibigay-daan ang bahaging ito sa mental na alabok habang bumababa ang dopamina. Gumawa ng konkretong plano imbes na hipotetikal na sitwasyon.",
+            4: "Depresyon na Kristalisasyon: Ang serotonina ay nagiging kristal na kalungkutan. Buksan ang siklo sa pamamagitan ng pag-expose sa sikat ng araw at mga gawain na nakaka-endorphin.",
+            5: "Pagtanggap na Oksidasyon: Habang ibinibigay mo ang loob, ang neural na daanan ay nagsusulit at nagrereorganisa. Naglalagay ito ng espasyo para sa bagong koneksyon at oportunidad sa paglago.",
+            6: "Sariling Pagmamahal na Sintesis: Ang produksyon ng oksitosina ay tumaas habang nililinang mo ang iyong sarili. Nagbibigay ito ng feedback loop ng positibong pagpaparami.",
+            7: "Rewiring ng Neural na Daanan: Ang mga reseptor ng dopamina ay muling nag-aayos sa paglipas ng panahon. Palitan ang negatibong pattern ng pag-iisip gamit ang mga kapangyarihang mantra.",
+            8: "Pagbabalik ng Emosyonal na Balansya: Ang kortisol at adrenalin ay natural na nagbabalanse. Praktisin ang pagmamasid upang ma-accelerate ang proseso ng homeostasis.",
+            9: "Rekonstruksyon ng Identidad: Habang inaalala mo ang iyong sarili matapos ang pagkawala ng pag-ibig, ang mga neurotransmitter ay umaangkop. Tinanggap ang transformasyon bilang alkemiya para sa personal na paglago.",
+            10: "Pag-aktibasyon ng Potensyal na Hinaharap: Ang endorphins ay umuusbong kapag nakafocus ka sa mga posibilidad. Ito nagpapabilis sa pagbuo ng bagong romantikong at platonicong koneksyon."
+        };
+        // Talumpati na teksto
+        const summaryText = "Talumpati sa Paggaling: Ang Agham ng Pag-alis. Ang pagkawala ng pag-ibig ay nagtrigger ng komplikadong neurokimikal na proseso na kahalintulad ng sintomas ng pag-withdrawal. Sa pamamagitan ng pag-unawa sa mga reaksiyong ito, maaari kang aktibong makilahok sa iyong pagbawi. Tandaan: may layunin ang bawat emosyon, at ang paggaling ay sumusunod sa mga natural na batas ng kimika at biyolohiya. Maghintay ka sa iyong sarili habang nababalikan ng iyong panloob na ekosistema!";
+        // Function para magbigay-boses
+        function speak(text) {
+            if (synth.speaking) {
+                synth.cancel();
+            }
+            
+            const utterance = new SpeechSynthesisUtterance(text);
+            utterance.rate = 0.9;
+            utterance.pitch = 1;
+            utterance.volume = 1;
+            
+            // Itakda ang boses (subukan na mahanap ang isang mahusay na boses)
+            const voices = synth.getVoices();
+            const femaleVoice = voices.find(v => v.name.includes('Female') || v.name.includes('Google UK English Female'));
+            if (femaleVoice) {
+                utterance.voice = femaleVoice;
+            }
+            
+            synth.speak(utterance);
+        }
+        // Idagdag ang mga event listener sa mga kard ng reaksiyon
+        document.querySelectorAll('.reaction-card').forEach(card => {
+            card.addEventListener('click', () => {
+                const reactionNumber = card.dataset.reaction;
+                const indicator = card.querySelector('.speaking-indicator');
+                
+                // Ipakita ang indikador ng pagbigkas
+                indicator.classList.add('active');
+                
+                // Bigkasin ang teksto ng reaksiyon
+                speak(reactionTexts[reactionNumber]);
+                
+                // Itago ang indikador matapos ang pagbigkas
+                setTimeout(() => {
+                    indicator.classList.remove('active');
+                }, 3000);
+            });
+        });
+        // Idagdag ang event listener sa talumpati
+        document.getElementById('summary').addEventListener('click', () => {
+            speak(summaryText);
+        });
+        // Simulan ang mga boses (kailangan ng ilang browser)
+        if (speechSynthesis.onvoiceschanged !== undefined) {
+            speechSynthesis.onvoiceschanged = () => {
+                // Ang mga boses ay nakaload na ngayon
+            };
+        }
+    </script>
+</body>
+</html>
